@@ -1,0 +1,14 @@
+# Ambiente virtual
+venv/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# Arquivos sensíveis
+.env
+
+# Build / distribuição
+build/
+dist/
+*.egg-info/
